@@ -28,3 +28,10 @@ python scripts/polish_site.py
 - `scripts/courses/*.html`: 일정 글 본문(하루 코스 타임라인). 고친 뒤 `python scripts/apply_courses.py` 실행
 - `scripts/trim_prices.py`: 도시 가이드에서 숙박·식비·총예산 금액을 덜어 냄 (교통·입장 요금은 유지)
 - 마지막에 항상 `python scripts/polish_site.py` 실행
+
+## 2026-12-23 갱신
+- 지금은 `06-site`의 HTML이 정본입니다. `03-content`의 md는 2026-10-22 이전 내용이므로 그대로 다시 생성하면 최신 수정이 사라집니다.
+- 겨울 추천 페이지: `06-site/regions/winter/`
+- 사진 갤러리: 원본 `05-assets/gallery`(용량 때문에 git 제외), 목록·설명·배치 `01-config/gallery.json`, 빌드 `scripts/gallery.py`. 모든 사진은 AI 생성 예시이며 페이지에 표시합니다.
+- 수정 후 `python scripts/polish_site.py` 실행(갤러리, 사이트맵 포함), main에 push하면 Netlify가 배포합니다.
+- 다시 확인할 것: 12월 18일 홋카이도 지진 주의 문구(12월 26일 이후 정리), 스카이라이너 2027년 3월 요금 인상 보도(공식 확인 전), 공항버스 막차 일부, 도시별 숙박세 일부.

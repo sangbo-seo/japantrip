@@ -13,6 +13,9 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup, Comment, NavigableString, Tag
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from gallery import add_gallery, ensure, strip_gallery
+
 try:
     from PIL import Image
 except ImportError:  # 이미지 변환은 선택
@@ -21,9 +24,9 @@ except ImportError:  # 이미지 변환은 선택
 ROOT = Path(__file__).resolve().parent.parent / "06-site"
 BASE = "https://japantrip.haesis.com"
 SITE = "일본 여행 가이드"
-CHECKED = "2026-10-22"
+CHECKED = "2026-12-23"
 FONT_CSS = "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
-CSS_VER = "4"
+CSS_VER = "5"
 
 MENU = [
     ("prepare", "준비", "출국 전에 할 일: 항공권, 입국, 통신, 돈, 짐"),
@@ -128,13 +131,13 @@ def header_html(pre, section):
             f'<nav class="gnav" aria-label="주 메뉴">{links}</nav></div></header>')
 
 
-def footer_html(pre):
+def footer_html(pre, checked=CHECKED):
     links = "".join(f'<a href="{pre}{k}/index.html">{v}</a>' for k, v, _ in MENU)
     return (f'<footer class="site-footer"><div class="wrap"><div class="cols">'
             f'<div><a class="brand" href="{pre}index.html">{LOGO}<span><b>{SITE}</b><small>JAPAN TRIP GUIDE</small></span></a>'
             f'<p>한국인 가족 여행자를 위한 일본 여행 정리. 공식 자료를 바탕으로 작성했으며, 요금·운행 시각·제도는 수시로 바뀌니 예약 전 공식 안내를 꼭 확인하세요.</p></div>'
             f'<nav aria-label="사이트 메뉴">{links}</nav></div>'
-            f'<div class="bottom"><span>기준일 {CHECKED}</span><span>© 2026 japantrip.haesis.com</span></div>'
+            f'<div class="bottom"><span>기준일 {checked}</span><span>© 2026 japantrip.haesis.com</span></div>'
             f'</div></footer>')
 
 
@@ -436,12 +439,15 @@ def process_page(path):
     is_home = depth == 0
     soup = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
 
+    strip_gallery(soup)
     old_header = soup.find("header", class_=["top", "site-header"])
     new_header = frag(header_html(pre, section))
     if old_header:
         old_header.replace_with(new_header)
     old_footer = soup.body.find("footer", recursive=False)
-    new_footer = frag(footer_html(pre))
+    stamp = soup.select_one("article .meta")
+    match = re.search(r"확인일 (\d{4}-\d{2}-\d{2})", stamp.get_text()) if stamp else None
+    new_footer = frag(footer_html(pre, match.group(1) if match else CHECKED))
     if old_footer:
         old_footer.replace_with(new_footer)
     else:
@@ -466,6 +472,7 @@ def process_page(path):
         image = f"{BASE}/img/{os.path.basename(jpg_of(hero.img['src']))}"
     fix_head(soup, pre, url, title, desc, image)
 
+    add_gallery(soup, pre, "/".join(parts))
     out = str(soup)
     out = re.sub(r"\n\s*\n", "\n", out)
     path.write_text(out, encoding="utf-8", newline="\n")
@@ -502,6 +509,17 @@ def build_home(soup, pre):
     menu_html = "".join(
         f'<a href="{pre}{k}/index.html"><small>{i + 1:02d}</small><b>{v}</b><span>{d}</span></a>'
         for i, (k, v, d) in enumerate(MENU))
+    winter = [
+        ("spk-snowfest", "눈 나라와 눈축제", "삿포로·오타루, 2027년 2월 초", "winter-snow"),
+        ("hkn-rotenburo", "온천에서 쉬기", "벳푸·하코네·도고·구로카와·아리마", "winter-onsen"),
+        ("tyo-illum", "불빛과 연말연시", "도쿄·오사카 일루미네이션, 고베·나가사키 축제", "winter-lights"),
+        ("oka-sakura", "따뜻한 남쪽과 이른 벚꽃", "오키나와의 1월 벚꽃", "winter-south"),
+    ]
+    for name, *_ in winter:
+        ensure(name)
+    winter_html = "".join(
+        f'<a class="card" href="{pre}regions/winter/index.html#{anchor}"><img src="{pre}img/gallery/{name}-sm.webp" alt="{t} (AI 생성 예시 이미지)" loading="lazy" width="640" height="400"><div><b>{t}</b><span>{d}</span></div></a>'
+        for name, t, d, anchor in winter)
     main.clear()
     main.append(frag(f'''
 <section class="home-hero" style="background-image:url('{pre}{hero_bg}')"><div class="wrap">
@@ -510,10 +528,12 @@ def build_home(soup, pre):
 <p>항공권부터 입국, 도시 선택, 일정, 교통, 현장 정보까지. 한국인 가족 여행자에게 필요한 내용만 공식 자료를 바탕으로 정리했습니다.</p>
 <div class="actions"><a class="btn primary" href="{pre}itineraries/index.html">일정 둘러보기</a><a class="btn light" href="{pre}regions/index.html">도시 고르기</a></div>
 </div></section>
+<section class="section"><div class="section-head"><div><h2>겨울(12~2월) 추천 여행</h2><p>지금 떠난다면 어떤 일본이 좋을까요?</p></div><a class="more" href="{pre}regions/winter/index.html">겨울 가이드 전체 →</a></div>
+<div class="cards">{winter_html}</div></section>
 <section class="section"><div class="section-head"><div><h2>어디서부터 시작할까요?</h2><p>질문 하나만 골라도 맞는 글로 안내합니다.</p></div></div>
 <div class="pick">{pick_html}</div></section>
 <section class="section"><div class="section-head"><div><h2>지금 바뀌는 제도</h2><p>출발 전에 꼭 알아야 할 변경 사항</p></div></div>
-<div class="notice"><a href="{pre}onsite/tax-free-2026-11/index.html"><span class="tag">11월부터</span><div><b>일본 면세 환급 절차 변경</b><span>11월 1일 구매분부터 세금 포함 결제 후 출국 때 환급받는 방식</span></div></a>
+<div class="notice"><a href="{pre}onsite/tax-free-2026-11/index.html"><span class="tag">시행 중</span><div><b>일본 면세는 환급 방식</b><span>2026년 11월 1일부터 세금 포함 결제 후 출국 때 환급받습니다</span></div></a>
 <a href="{pre}prepare/entry/index.html"><span class="tag">입국</span><div><b>Visit Japan Web 입국·세관</b><span>입국 등록과 세관 신고를 미리 준비하는 방법</span></div></a></div></section>
 <section class="section"><div class="section-head"><div><h2>도시별 여행 가이드</h2><p>공항 접근, 숙소 권역, 아이 동반 코스, 예산까지 도시마다 정리했습니다.</p></div><a class="more" href="{pre}regions/index.html">전체 지역 보기 →</a></div>
 {city_html}</section>
@@ -561,12 +581,25 @@ def fix_slug_links(path, titles):
         path.write_text(t, encoding="utf-8", newline="\n")
 
 
+def write_sitemap(pages):
+    rows = []
+    for p in pages:
+        parts = p.relative_to(ROOT).parts[:-1]
+        url = BASE + "/" + ("/".join(parts) + "/" if parts else "")
+        m = re.search(r"확인일 (\d{4}-\d{2}-\d{2})", p.read_text(encoding="utf-8"))
+        rows.append(f"  <url><loc>{url}</loc><lastmod>{m.group(1) if m else CHECKED}</lastmod></url>")
+    (ROOT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "\n".join(rows) + "\n</urlset>\n", encoding="utf-8", newline="\n")
+
+
 def main():
     pages = sorted(p for p in ROOT.rglob("index.html"))
     titles = page_titles(pages)
     for p in pages:
         fix_slug_links(p, titles)
         process_page(p)
+    write_sitemap(sorted(ROOT.rglob("index.html")))
     print(f"{len(pages)} pages processed")
 
 

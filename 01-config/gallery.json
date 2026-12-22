@@ -1,0 +1,795 @@
+{
+ "note": "사진은 AI로 만든 예시 이미지입니다. 실제 장소·시설·음식의 모습과 다를 수 있습니다.",
+ "images": {
+  "osk-castle": {
+   "title": "오사카성",
+   "desc": "해자와 성벽에 둘러싸인 천수각. 공원이 넓어 아이와 걷기 좋습니다.",
+   "prompt": "Osaka Castle main tower with its white walls, green copper roofs and golden ornaments above a stone wall and moat, clear winter day"
+  },
+  "osk-dotonbori": {
+   "title": "도톤보리",
+   "desc": "강을 따라 간판과 먹거리 가게가 이어지는 거리입니다.",
+   "prompt": "Dotonbori canal in Osaka at night, restaurant buildings with plain colorful glowing light panels and paper lanterns reflected in the water, crowds on the riverside walkway, no advertising figures, no mascots, no running man, no characters, no brands"
+  },
+  "osk-kaiyukan": {
+   "title": "수족관",
+   "desc": "큰 수조를 따라 내려가며 보는 실내 코스. 비 오는 날에도 좋습니다.",
+   "prompt": "a huge aquarium tank with a whale shark, a family with children silhouetted looking up"
+  },
+  "osk-takoyaki": {
+   "title": "타코야키",
+   "desc": "철판에서 바로 구워 뜨겁습니다. 아이에게는 식혀 주세요.",
+   "prompt": "freshly cooked takoyaki in a paper boat with sauce and bonito flakes, close up, street stall"
+  },
+  "kyo-kiyomizu": {
+   "title": "기요미즈데라",
+   "desc": "언덕 위 목조 무대에서 교토 시내를 내려다봅니다.",
+   "prompt": "Kiyomizu-dera temple wooden stage on tall pillars on a forested hillside overlooking Kyoto, winter with a few bare trees"
+  },
+  "kyo-fushimi": {
+   "title": "후시미 이나리 신사",
+   "desc": "붉은 도리이가 끝없이 이어지는 산길. 오르는 만큼 시간이 걸립니다.",
+   "prompt": "the tunnel of vermilion torii gates at Fushimi Inari shrine, a path with a few visitors walking, soft light, no writing on the gates"
+  },
+  "kyo-arashiyama": {
+   "title": "아라시야마 대숲",
+   "desc": "키 큰 대나무 사이를 걷는 산책길. 이른 아침이 한적합니다.",
+   "prompt": "Arashiyama bamboo grove path in Kyoto with tall green bamboo, early morning, few people"
+  },
+  "kyo-kinkaku": {
+   "title": "긴카쿠지(금각사)",
+   "desc": "연못에 비친 금빛 누각이 대표 풍경입니다.",
+   "prompt": "Kinkaku-ji golden pavilion reflected in a calm pond, pine trees, clear sky"
+  },
+  "kob-port": {
+   "title": "고베 항구",
+   "desc": "붉은 포트타워와 바다가 어우러진 야경 산책 코스입니다.",
+   "prompt": "Kobe harborland waterfront at dusk with the red hourglass shaped Kobe Port Tower and the white wave-like maritime museum roof"
+  },
+  "kob-kitano": {
+   "title": "기타노 이진칸",
+   "desc": "옛 서양식 저택이 남은 언덕 동네입니다.",
+   "prompt": "Kitano Ijinkan district in Kobe, historic western style houses with weathercock on a sloping street, no readable signs"
+  },
+  "kob-arima": {
+   "title": "아리마 온천",
+   "desc": "좁은 골목에 온천 여관과 가게가 모인 마을입니다.",
+   "prompt": "narrow sloping street of Arima Onsen with old dark wooden shops and a faint steam, visitors in winter coats"
+  },
+  "nar-deer": {
+   "title": "나라 공원 사슴",
+   "desc": "사슴은 야생동물입니다. 아이가 먹이를 줄 때 곁에서 지켜보세요.",
+   "prompt": "deer in Nara Park on grass with temple trees behind, a parent and child watching calmly from a short distance"
+  },
+  "nar-todaiji": {
+   "title": "도다이지",
+   "desc": "거대한 목조 대불전. 사슴 공원과 함께 둘러봅니다.",
+   "prompt": "the Great Buddha Hall of Todai-ji in Nara, massive wooden temple with two golden horn ornaments on the roof, visitors on the approach"
+  },
+  "tyo-asakusa": {
+   "title": "아사쿠사 센소지",
+   "desc": "큰 붉은 등이 걸린 문과 참배길 상점가를 걷습니다.",
+   "prompt": "Senso-ji temple in Asakusa Tokyo, the red main hall and five storied pagoda, approach street with visitors, the large red lantern without any writing"
+  },
+  "tyo-shibuya": {
+   "title": "시부야 교차로",
+   "desc": "네온 속 횡단보도. 아이 손을 잡고 건너세요.",
+   "prompt": "Shibuya scramble crossing at night seen from above, crowds crossing, bright blank billboards without any text"
+  },
+  "tyo-tower": {
+   "title": "도쿄 타워 야경",
+   "desc": "붉은 타워와 도심 불빛. 겨울은 공기가 맑아 잘 보입니다.",
+   "prompt": "Tokyo Tower glowing orange red at blue hour among city buildings, clear winter air"
+  },
+  "tyo-illum": {
+   "title": "겨울 일루미네이션",
+   "desc": "가로수를 수놓는 불빛은 겨울 도쿄의 즐길거리입니다.",
+   "prompt": "a Tokyo boulevard with bare trees covered in champagne gold winter illumination, people in coats walking, no signs"
+  },
+  "yko-mm": {
+   "title": "미나토미라이",
+   "desc": "대관람차와 바다가 보이는 항구 산책 코스입니다.",
+   "prompt": "Yokohama Minato Mirai skyline at dusk with the large ferris wheel and Landmark Tower by the water, no text on the wheel"
+  },
+  "yko-redbrick": {
+   "title": "아카렌가 창고",
+   "desc": "붉은 벽돌 창고를 개조한 상업 공간입니다.",
+   "prompt": "Yokohama Red Brick Warehouse buildings with a wide plaza by the harbor, blue sky"
+  },
+  "yko-chinatown": {
+   "title": "요코하마 차이나타운",
+   "desc": "화려한 패루와 찐빵 가게가 이어집니다.",
+   "prompt": "Yokohama Chinatown ornate colorful Chinese gate and street with steamed bun stalls, signs blurred and unreadable"
+  },
+  "hkn-ashi": {
+   "title": "아시노코 호수",
+   "desc": "호수 위 유람선과 붉은 도리이, 맑은 날에는 후지산이 보입니다.",
+   "prompt": "Lake Ashi in Hakone with a red torii gate standing in the water at the shore and Mount Fuji snow capped in the distance, clear winter day"
+  },
+  "hkn-ropeway": {
+   "title": "하코네 로프웨이",
+   "desc": "화산 골짜기 위를 건너는 케이블카. 바람이 세면 멈춥니다.",
+   "prompt": "Hakone ropeway gondola over the steaming volcanic valley of Owakudani with Mount Fuji behind"
+  },
+  "hkn-rotenburo": {
+   "title": "노천 온천",
+   "desc": "겨울 노천탕. 몸을 먼저 데우고 급하게 일어서지 마세요.",
+   "prompt": "an empty outdoor Japanese rotenburo hot spring bath surrounded by rocks and snow dusted trees, rising steam, no people"
+  },
+  "ngy-castle": {
+   "title": "나고야성",
+   "desc": "금빛 샤치호코 장식이 올라간 성. 천수각 내부는 폐관 중이라 본마루 어전을 함께 둘러봅니다.",
+   "prompt": "Nagoya Castle exterior with green roofs and golden shachihoko ornaments, stone walls, clear day"
+  },
+  "ngy-meshi": {
+   "title": "나고야 음식",
+   "desc": "미소카츠 등 진한 된장 맛이 특징입니다.",
+   "prompt": "miso katsu pork cutlet with thick dark miso sauce, shredded cabbage and rice on a tray, close up"
+  },
+  "spk-snowfest": {
+   "title": "삿포로 눈축제",
+   "desc": "대형 눈조각과 조명. 미끄러지지 않는 신발이 필요합니다.",
+   "prompt": "Sapporo Snow Festival at night in Odori Park, a large illuminated snow sculpture of a fantasy castle, visitors in thick winter clothes, no characters, no text"
+  },
+  "spk-otaru": {
+   "title": "오타루 운하",
+   "desc": "눈 쌓인 창고와 가스등이 어우러진 겨울 풍경입니다.",
+   "prompt": "Otaru canal in winter at blue hour, snow covered old stone warehouses and glowing gas lamps reflected in water"
+  },
+  "spk-soup": {
+   "title": "스프카레",
+   "desc": "채소와 닭다리가 들어간 국물 카레. 맵기를 고를 수 있습니다.",
+   "prompt": "Hokkaido soup curry with a whole chicken leg and colorful roasted vegetables, bowl of rice beside, close up"
+  },
+  "spk-ski": {
+   "title": "눈놀이",
+   "desc": "장갑과 방수 신발을 챙기면 아이가 눈을 마음껏 즐깁니다.",
+   "prompt": "a Japanese or Korean family with two children sledding on a gentle snowy slope in Hokkaido, bright day, warm clothes"
+  },
+  "oka-shuri": {
+   "title": "슈리성",
+   "desc": "붉은 빛의 류큐 왕국 성. 정전 관람은 예약 안내를 확인하세요.",
+   "prompt": "Shuri Castle Seiden main hall in Okinawa, vivid vermilion red two tiered building with curved red tiled roof and dragon ornaments, stone paved red and white striped courtyard"
+  },
+  "oka-churaumi": {
+   "title": "추라우미 수족관",
+   "desc": "거대한 수조에서 고래상어를 만납니다.",
+   "prompt": "Okinawa aquarium giant tank with whale sharks and manta rays, small silhouettes of visitors"
+  },
+  "oka-beach": {
+   "title": "오키나와 겨울 바다",
+   "desc": "겨울은 수영보다 산책과 드라이브에 어울립니다.",
+   "prompt": "an Okinawa beach in mild winter with turquoise water and white sand, a family walking in light jackets, nobody swimming"
+  },
+  "oka-sakura": {
+   "title": "이른 벚꽃",
+   "desc": "본섬 북부에서는 1~2월에 진분홍 벚꽃이 핍니다.",
+   "prompt": "deep pink Taiwan cherry blossoms along stone steps in northern Okinawa in January, green surroundings"
+  },
+  "fuk-yatai": {
+   "title": "나카스 야타이",
+   "desc": "강변 포장마차. 자리가 좁고 현금 위주입니다.",
+   "prompt": "Fukuoka Nakasu riverside yatai food stalls at night with warm lights reflected in the river, customers seated, curtains without writing"
+  },
+  "fuk-dazaifu": {
+   "title": "다자이후 텐만구",
+   "desc": "참배길 떡을 맛보며 걷는 반나절 코스입니다.",
+   "prompt": "Dazaifu Tenmangu shrine approach with vermilion arched bridge over a pond and plum blossoms beginning to bloom"
+  },
+  "fuk-ramen": {
+   "title": "하카타 라멘",
+   "desc": "뽀얀 돼지뼈 국물과 가는 면이 특징입니다.",
+   "prompt": "a bowl of Hakata tonkotsu ramen with chashu pork, green onion and thin noodles, close up"
+  },
+  "fuk-momochi": {
+   "title": "모모치 해변",
+   "desc": "후쿠오카 타워 앞 도심 해변입니다.",
+   "prompt": "Momochi seaside park in Fukuoka with the slender mirrored Fukuoka Tower behind a sandy beach, winter afternoon"
+  },
+  "kmj-castle": {
+   "title": "구마모토성",
+   "desc": "지진 피해를 복구하며 공개 중인 검은 성입니다.",
+   "prompt": "Kumamoto Castle black and white main towers with curved stone walls, clear sky"
+  },
+  "kmj-aso": {
+   "title": "아소의 화산 평원",
+   "desc": "넓은 초원과 화산. 분화 경계에 따라 접근이 제한됩니다.",
+   "prompt": "the wide Aso caldera grassland in winter with golden dry grass and a volcano with a thin white plume, seen from a distant viewpoint"
+  },
+  "kmj-kurokawa": {
+   "title": "구로카와 온천",
+   "desc": "계곡 온천 마을. 겨울 밤 대나무 등불이 아름답습니다.",
+   "prompt": "Kurokawa Onsen village in winter evening, spherical bamboo lanterns glowing along a mountain river, traditional wooden inns"
+  },
+  "myj-dogo": {
+   "title": "도고온천 본관",
+   "desc": "보존수리를 마친 오래된 목조 온천 건물입니다.",
+   "prompt": "Dogo Onsen Honkan in Matsuyama, historic three story wooden bathhouse with layered tiled roofs, evening lights"
+  },
+  "myj-castle": {
+   "title": "마쓰야마성",
+   "desc": "로프웨이를 타고 오르는 산 위의 성입니다.",
+   "prompt": "Matsuyama Castle on a hilltop with stone walls and the city and Seto Inland Sea far below"
+  },
+  "myj-tram": {
+   "title": "노면전차",
+   "desc": "느린 전차를 타고 시내와 온천을 오갑니다.",
+   "prompt": "a retro orange tram running through a Matsuyama city street, no readable signs"
+  },
+  "bpu-steam": {
+   "title": "벳푸 온천 증기",
+   "desc": "마을 곳곳에서 온천 김이 피어오릅니다.",
+   "prompt": "view over Beppu town with many white steam plumes rising from hot spring vents at winter dawn, mountains and bay"
+  },
+  "bpu-jigoku": {
+   "title": "지옥순례",
+   "desc": "색이 다른 뜨거운 연못. 난간 밖으로 손을 내밀지 않게 하세요.",
+   "prompt": "the cobalt blue steaming hot pond Umi Jigoku in Beppu viewed behind a safety railing, visitors, greenery"
+  },
+  "bpu-sand": {
+   "title": "모래찜질",
+   "desc": "따뜻한 모래를 덮고 쉬는 벳푸의 온천 체험입니다.",
+   "prompt": "Beppu sand bath, two adults in yukata lying covered in warm dark sand up to the neck under a wooden roof, an attendant with a shovel"
+  },
+  "ngs-glover": {
+   "title": "나가사키 언덕",
+   "desc": "항구를 내려다보는 옛 서양식 저택 거리입니다.",
+   "prompt": "Glover Garden in Nagasaki, colonial era western house with verandas on a hill overlooking the harbor"
+  },
+  "ngs-lantern": {
+   "title": "나가사키 랜턴 페스티벌",
+   "desc": "음력 설 무렵 거리를 밝히는 등불 축제입니다.",
+   "prompt": "Nagasaki Lantern Festival, hundreds of red and yellow paper lanterns without writing strung over a street and river bridge, evening crowd"
+  },
+  "ngs-champon": {
+   "title": "짬뽕",
+   "desc": "해산물과 채소가 듬뿍 든 나가사키 국수입니다.",
+   "prompt": "a bowl of Nagasaki champon noodles with cloudy white broth, seafood and vegetables, close up"
+  },
+  "tkm-ritsurin": {
+   "title": "리쓰린 공원",
+   "desc": "소나무와 연못, 아치 다리를 천천히 걷는 정원입니다.",
+   "prompt": "Ritsurin Garden in Takamatsu, sculpted pine trees, a pond with an arched wooden bridge and a wooded mountain behind"
+  },
+  "tkm-udon": {
+   "title": "사누키 우동",
+   "desc": "쫄깃한 면. 셀프 주문 방식의 가게가 많습니다.",
+   "prompt": "a bowl of Sanuki udon with thick noodles, grated ginger, green onion and tempura beside, close up"
+  },
+  "tkm-naoshima": {
+   "title": "예술의 섬",
+   "desc": "세토 내해의 섬으로 배를 타고 다녀옵니다.",
+   "prompt": "a calm Seto Inland Sea island pier with small ferry and modern minimal architecture on a hillside, no sculptures of pumpkins"
+  },
+  "food-sushi": {
+   "title": "회전초밥",
+   "desc": "아이 메뉴를 고르기 쉬운 편입니다. 고추냉이는 따로 받으세요.",
+   "prompt": "a conveyor belt sushi counter with plates of salmon, egg and shrimp sushi, a child hand reaching"
+  },
+  "food-udon-kids": {
+   "title": "따뜻한 우동",
+   "desc": "맵지 않아 아이 첫 끼로 무난합니다. 메밀을 함께 쓰는 곳은 알레르기를 확인하세요.",
+   "prompt": "a child friendly small bowl of warm udon with a slice of kamaboko and green onion, wooden table"
+  },
+  "food-konbini": {
+   "title": "편의점 간식",
+   "desc": "삼각김밥과 따뜻한 음료는 이동 중 유용합니다.",
+   "prompt": "top view of onigiri rice balls, an egg sandwich and a warm tea bottle with plain unbranded packaging on a simple table, no people, no scenery"
+  },
+  "food-nabe": {
+   "title": "겨울 나베",
+   "desc": "여럿이 나눠 먹는 전골은 겨울 저녁에 잘 맞습니다.",
+   "prompt": "a Japanese hot pot nabe with vegetables, tofu and thinly sliced meat simmering on a table, steam"
+  },
+  "tr-shinkansen": {
+   "title": "신칸센",
+   "desc": "도시 사이를 빠르게 잇습니다. 큰 짐 규정을 확인하세요.",
+   "prompt": "a white Japanese shinkansen bullet train arriving at a station platform with passengers waiting behind the line, no logos"
+  },
+  "tr-airport": {
+   "title": "공항 도착",
+   "desc": "입국 뒤 이동 수단 승강장을 확인합니다.",
+   "prompt": "inside a modern airport arrivals hall, a family with suitcases walking on a polished floor, plain interior walls and glass, no mountain, no cherry blossoms, no signs"
+  },
+  "tr-bus": {
+   "title": "시내버스",
+   "desc": "뒷문으로 타는지 앞문으로 타는지 지역마다 다릅니다.",
+   "prompt": "a Japanese city bus stopping at a bus stop with a short queue, no readable text"
+  },
+  "tr-car": {
+   "title": "렌터카 드라이브",
+   "desc": "일본은 좌측통행. 겨울 산길은 적설 타이어를 확인하세요.",
+   "prompt": "a compact car driving on the left side of a Japanese mountain road with light snow on the roadside, right hand drive"
+  },
+  "tr-night": {
+   "title": "심야 이동",
+   "desc": "늦은 도착은 막차 시각을 먼저 확인합니다.",
+   "prompt": "a quiet Japanese train station entrance late at night with a taxi waiting, no readable signs"
+  },
+  "shop-arcade": {
+   "title": "상점가 쇼핑",
+   "desc": "지붕 있는 아케이드는 추운 날에도 걷기 좋습니다.",
+   "prompt": "a covered Japanese shotengai shopping arcade with many small shops and shoppers, signs without readable text"
+  },
+  "etq-shrine": {
+   "title": "신사 참배 예절",
+   "desc": "손 씻는 곳과 조용한 참배. 사진 금지 표시를 따르세요.",
+   "prompt": "a family rinsing hands with bamboo ladles at a shrine purification fountain"
+  },
+  "win-shirakawa": {
+   "title": "눈 덮인 갓쇼 마을",
+   "desc": "두꺼운 초가지붕에 눈이 쌓인 산골 풍경입니다.",
+   "prompt": "Shirakawa-go gassho-zukuri farmhouses with thick thatched roofs covered in snow at dusk with warm window light"
+  },
+  "prep-packing": {
+   "title": "겨울 짐 싸기",
+   "desc": "얇은 옷을 겹치고 벗기 쉬운 겉옷을 챙깁니다.",
+   "prompt": "an open suitcase on a bed neatly packed with winter layers, gloves, scarf, children knit hat and waterproof boots, no text"
+  }
+ },
+ "pages": {
+  "regions": {
+   "label": "일본 곳곳",
+   "ids": [
+    "tyo-asakusa",
+    "kyo-fushimi",
+    "spk-otaru",
+    "oka-beach"
+   ]
+  },
+  "regions/osaka": {
+   "label": "오사카",
+   "ids": [
+    "osk-castle",
+    "osk-dotonbori",
+    "osk-kaiyukan",
+    "osk-takoyaki"
+   ]
+  },
+  "regions/kyoto": {
+   "label": "교토",
+   "ids": [
+    "kyo-kiyomizu",
+    "kyo-fushimi",
+    "kyo-arashiyama",
+    "kyo-kinkaku"
+   ]
+  },
+  "regions/kobe": {
+   "label": "고베",
+   "ids": [
+    "kob-port",
+    "kob-kitano",
+    "kob-arima"
+   ]
+  },
+  "regions/nara": {
+   "label": "나라",
+   "ids": [
+    "nar-deer",
+    "nar-todaiji"
+   ]
+  },
+  "regions/tokyo": {
+   "label": "도쿄",
+   "ids": [
+    "tyo-asakusa",
+    "tyo-shibuya",
+    "tyo-tower",
+    "tyo-illum"
+   ]
+  },
+  "regions/yokohama": {
+   "label": "요코하마",
+   "ids": [
+    "yko-mm",
+    "yko-redbrick",
+    "yko-chinatown"
+   ]
+  },
+  "regions/hakone": {
+   "label": "하코네",
+   "ids": [
+    "hkn-ashi",
+    "hkn-ropeway",
+    "hkn-rotenburo"
+   ]
+  },
+  "regions/nagoya": {
+   "label": "나고야",
+   "ids": [
+    "ngy-castle",
+    "ngy-meshi"
+   ]
+  },
+  "regions/sapporo": {
+   "label": "삿포로",
+   "ids": [
+    "spk-snowfest",
+    "spk-otaru",
+    "spk-soup",
+    "spk-ski"
+   ]
+  },
+  "regions/okinawa": {
+   "label": "오키나와",
+   "ids": [
+    "oka-shuri",
+    "oka-churaumi",
+    "oka-beach",
+    "oka-sakura"
+   ]
+  },
+  "regions/fukuoka": {
+   "label": "후쿠오카",
+   "ids": [
+    "fuk-yatai",
+    "fuk-dazaifu",
+    "fuk-ramen",
+    "fuk-momochi"
+   ]
+  },
+  "regions/kumamoto": {
+   "label": "구마모토",
+   "ids": [
+    "kmj-castle",
+    "kmj-aso",
+    "kmj-kurokawa"
+   ]
+  },
+  "regions/matsuyama": {
+   "label": "마쓰야마",
+   "ids": [
+    "myj-dogo",
+    "myj-castle",
+    "myj-tram"
+   ]
+  },
+  "regions/beppu": {
+   "label": "벳푸",
+   "ids": [
+    "bpu-steam",
+    "bpu-jigoku",
+    "bpu-sand"
+   ]
+  },
+  "regions/nagasaki": {
+   "label": "나가사키",
+   "ids": [
+    "ngs-glover",
+    "ngs-lantern",
+    "ngs-champon"
+   ]
+  },
+  "regions/takamatsu": {
+   "label": "다카마쓰",
+   "ids": [
+    "tkm-ritsurin",
+    "tkm-udon",
+    "tkm-naoshima"
+   ]
+  },
+  "regions/kyushu": {
+   "label": "규슈",
+   "ids": [
+    "fuk-momochi",
+    "kmj-aso",
+    "bpu-jigoku",
+    "ngs-glover"
+   ]
+  },
+  "regions/kansai": {
+   "label": "간사이",
+   "ids": [
+    "osk-castle",
+    "kyo-kinkaku",
+    "nar-todaiji",
+    "kob-port"
+   ]
+  },
+  "regions/kanto": {
+   "label": "간토",
+   "ids": [
+    "tyo-tower",
+    "yko-mm",
+    "hkn-ashi"
+   ]
+  },
+  "regions/etc": {
+   "label": "주부·시코쿠·기타",
+   "ids": [
+    "ngy-castle",
+    "myj-castle",
+    "tkm-ritsurin",
+    "spk-otaru"
+   ]
+  },
+  "regions/dogo-onsen-honkan-guide": {
+   "label": "도고온천",
+   "ids": [
+    "myj-dogo",
+    "myj-tram"
+   ]
+  },
+  "regions/matsuyama-uchiko-daytrip": {
+   "label": "마쓰야마 출발",
+   "ids": [
+    "myj-tram"
+   ]
+  },
+  "regions/themes": {
+   "label": "테마 여행",
+   "ids": [
+    "hkn-rotenburo",
+    "osk-kaiyukan",
+    "food-nabe",
+    "win-shirakawa"
+   ]
+  },
+  "regions/winter": {
+   "label": "겨울 일본",
+   "ids": [
+    "spk-snowfest",
+    "spk-otaru",
+    "bpu-sand",
+    "kmj-kurokawa",
+    "tyo-illum",
+    "ngs-lantern",
+    "oka-sakura",
+    "win-shirakawa"
+   ]
+  },
+  "itineraries": {
+   "label": "일정 속 장면",
+   "ids": [
+    "osk-castle",
+    "tyo-asakusa",
+    "fuk-dazaifu",
+    "myj-dogo"
+   ]
+  },
+  "itineraries/fukuoka-2n3d": {
+   "label": "이 일정의 장면",
+   "ids": [
+    "fuk-ramen",
+    "fuk-yatai",
+    "fuk-dazaifu"
+   ]
+  },
+  "itineraries/fukuoka-3n4d-family": {
+   "label": "이 일정의 장면",
+   "ids": [
+    "fuk-momochi",
+    "fuk-dazaifu",
+    "fuk-yatai"
+   ]
+  },
+  "itineraries/fukuoka-4n5d-family": {
+   "label": "이 일정의 장면",
+   "ids": [
+    "fuk-dazaifu",
+    "fuk-momochi",
+    "fuk-ramen"
+   ]
+  },
+  "itineraries/kumamoto-3n4d-family": {
+   "label": "이 일정의 장면",
+   "ids": [
+    "kmj-castle",
+    "kmj-aso",
+    "kmj-kurokawa"
+   ]
+  },
+  "itineraries/matsuyama-3n4d-slow": {
+   "label": "이 일정의 장면",
+   "ids": [
+    "myj-castle",
+    "myj-tram",
+    "myj-dogo"
+   ]
+  },
+  "itineraries/osaka-2n3d-family": {
+   "label": "이 일정의 장면",
+   "ids": [
+    "osk-castle",
+    "osk-dotonbori",
+    "osk-kaiyukan"
+   ]
+  },
+  "itineraries/osaka-3n4d-family": {
+   "label": "이 일정의 장면",
+   "ids": [
+    "osk-castle",
+    "osk-kaiyukan",
+    "osk-takoyaki"
+   ]
+  },
+  "itineraries/osaka-4n5d-kyoto-family": {
+   "label": "이 일정의 장면",
+   "ids": [
+    "osk-dotonbori",
+    "kyo-kiyomizu",
+    "kyo-fushimi"
+   ]
+  },
+  "itineraries/tokyo-3n4d-family": {
+   "label": "이 일정의 장면",
+   "ids": [
+    "tyo-asakusa",
+    "tyo-shibuya",
+    "tyo-tower"
+   ]
+  },
+  "transport": {
+   "label": "일본의 이동 수단",
+   "ids": [
+    "tr-airport",
+    "tr-shinkansen",
+    "tr-bus",
+    "tr-car"
+   ]
+  },
+  "transport/airport": {
+   "label": "공항에서 시내로",
+   "ids": [
+    "tr-airport",
+    "tr-bus"
+   ]
+  },
+  "transport/intercity": {
+   "label": "도시 간 이동",
+   "ids": [
+    "tr-shinkansen"
+   ]
+  },
+  "transport/car": {
+   "label": "렌터카",
+   "ids": [
+    "tr-car"
+   ]
+  },
+  "transport/late-night": {
+   "label": "늦은 도착",
+   "ids": [
+    "tr-night"
+   ]
+  },
+  "transport/local": {
+   "label": "도시 안 이동",
+   "ids": [
+    "tr-bus",
+    "myj-tram"
+   ]
+  },
+  "transport/tokyo-airport-to-city": {
+   "label": "도쿄 도착",
+   "ids": [
+    "tr-airport",
+    "tyo-tower"
+   ]
+  },
+  "transport/kmj-airport-to-city": {
+   "label": "구마모토 도착",
+   "ids": [
+    "tr-airport",
+    "kmj-castle"
+   ]
+  },
+  "transport/myj-airport-to-dogo": {
+   "label": "도고 가는 길",
+   "ids": [
+    "myj-tram",
+    "myj-dogo"
+   ]
+  },
+  "transport/kumamoto-aso-kurokawa-rentcar": {
+   "label": "아소·구로카와 드라이브",
+   "ids": [
+    "tr-car",
+    "kmj-aso",
+    "kmj-kurokawa"
+   ]
+  },
+  "onsite": {
+   "label": "현장에서 만나는 일본",
+   "ids": [
+    "food-sushi",
+    "etq-shrine",
+    "shop-arcade",
+    "hkn-rotenburo"
+   ]
+  },
+  "onsite/food": {
+   "label": "일본 음식",
+   "ids": [
+    "food-sushi",
+    "food-udon-kids",
+    "food-nabe",
+    "food-konbini"
+   ]
+  },
+  "onsite/kids": {
+   "label": "아이와 즐기기",
+   "ids": [
+    "osk-kaiyukan",
+    "nar-deer",
+    "spk-ski",
+    "food-udon-kids"
+   ]
+  },
+  "onsite/season": {
+   "label": "겨울 풍경",
+   "ids": [
+    "spk-snowfest",
+    "oka-sakura",
+    "win-shirakawa"
+   ]
+  },
+  "onsite/shopping": {
+   "label": "쇼핑",
+   "ids": [
+    "shop-arcade"
+   ]
+  },
+  "onsite/etiquette": {
+   "label": "예절",
+   "ids": [
+    "etq-shrine",
+    "hkn-rotenburo"
+   ]
+  },
+  "onsite/tax-free-2026-11": {
+   "label": "쇼핑 거리",
+   "ids": [
+    "shop-arcade"
+   ]
+  },
+  "prepare": {
+   "label": "출발 준비",
+   "ids": [
+    "prep-packing",
+    "tr-airport"
+   ]
+  },
+  "prepare/packing": {
+   "label": "겨울 짐",
+   "ids": [
+    "prep-packing"
+   ]
+  }
+ },
+ "home": [
+  {
+   "id": "osk-dotonbori",
+   "page": "regions/osaka"
+  },
+  {
+   "id": "spk-otaru",
+   "page": "regions/sapporo"
+  },
+  {
+   "id": "tyo-asakusa",
+   "page": "regions/tokyo"
+  },
+  {
+   "id": "kyo-fushimi",
+   "page": "regions/kyoto"
+  },
+  {
+   "id": "bpu-steam",
+   "page": "regions/beppu"
+  },
+  {
+   "id": "nar-deer",
+   "page": "regions/nara"
+  },
+  {
+   "id": "kmj-kurokawa",
+   "page": "regions/kumamoto"
+  },
+  {
+   "id": "oka-shuri",
+   "page": "regions/okinawa"
+  }
+ ]
+}
