@@ -6,27 +6,15 @@ order: 2
 description: 어디로 갈지
 url: /regions/
 status: 검수
-last_checked: 2026-10-22
+last_checked: 2026-12-23
 ---
 
-# 지역
+어디로 갈지 고르는 글을 모았습니다. 지금 떠난다면 겨울 추천부터 보세요.
 
-어디로 갈지을 모았습니다. 기준일 2026-10-22.
-
-## 읽는 순서
+## 읽는 순서 {#읽는-순서}
 
 먼저 테마별 모음에서 여행 성격으로 도시를 고르고, 권역 페이지에서 도시를 비교한 뒤 도시 허브로 들어가세요.
 
-## 하위 목록
+## 이 메뉴의 글 {#하위-목록}
 
-| 항목 | 내용 | 글 |
-|---|---|---|
-| [테마별 모음](themes/_index.md) |  | 허브 페이지 |
-| [규슈](kyushu/_index.md) |  | 도시 4곳 |
-| [간사이](kansai/_index.md) |  | 도시 4곳 |
-| [간토](kanto/_index.md) |  | 도시 3곳 |
-| [주부·시코쿠·기타](etc/_index.md) |  | 도시 5곳 |
-
-## 규칙
-- 글 1건은 이 메뉴 안의 한 곳에만 둡니다.
-- 수치는 글 안의 출처와 확인일을 기준으로 합니다.
+<div class="linklist"><a href="../regions/winter/index.html"><b>겨울 일본 추천 여행지 (12~2월)</b><span>눈축제, 온천, 일루미네이션, 따뜻한 남쪽</span></a><a href="../regions/themes/index.html"><b>테마별 모음</b></a><a href="../regions/kyushu/index.html"><b>규슈</b></a><a href="../regions/kansai/index.html"><b>간사이</b></a><a href="../regions/kanto/index.html"><b>간토</b></a><a href="../regions/etc/index.html"><b>주부·시코쿠·기타</b></a></div>

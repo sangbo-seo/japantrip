@@ -30,8 +30,13 @@ python scripts/polish_site.py
 - 마지막에 항상 `python scripts/polish_site.py` 실행
 
 ## 2026-12-23 갱신
-- 지금은 `06-site`의 HTML이 정본입니다. `03-content`의 md는 2026-10-22 이전 내용이므로 그대로 다시 생성하면 최신 수정이 사라집니다.
+- `06-site`의 HTML과 `03-content`의 md가 같은 내용입니다(홈 제외).
+  - HTML을 고쳤으면: `python scripts/content_sync.py export`
+  - 원고를 고쳤으면: `python scripts/content_sync.py build`
+  - 일치 확인: `python scripts/content_sync.py check` (different: 0)
+- 일정 본문 조각 `scripts/courses/*.html`도 현재 본문과 같습니다. 일정 글을 다른 방법으로 고쳤다면 조각도 함께 갱신해야 `apply_courses.py`가 되돌리지 않습니다.
 - 겨울 추천 페이지: `06-site/regions/winter/`
-- 사진 갤러리: 원본 `05-assets/gallery`(용량 때문에 git 제외), 목록·설명·배치 `01-config/gallery.json`, 빌드 `scripts/gallery.py`. 모든 사진은 AI 생성 예시이며 페이지에 표시합니다.
-- 수정 후 `python scripts/polish_site.py` 실행(갤러리, 사이트맵 포함), main에 push하면 Netlify가 배포합니다.
-- 다시 확인할 것: 12월 18일 홋카이도 지진 주의 문구(12월 26일 이후 정리), 스카이라이너 2027년 3월 요금 인상 보도(공식 확인 전), 공항버스 막차 일부, 도시별 숙박세 일부.
+- 사진 갤러리: 원본 `05-assets/gallery`(git 제외), 설정 `01-config/gallery.json`, 빌드 `scripts/gallery.py`. 모든 사진은 AI 생성 예시이며 페이지에 표시합니다.
+- 수정 후 `python scripts/polish_site.py` 실행, main에 push하면 Netlify가 배포합니다.
+- 재확인 결과와 출처: `04-tracking/audit-2026-12-23.md`
+- 다음에 볼 것: 12/26 이후 지진 주의 문구 정리, 2027-02-01 오키나와 숙박세 시행, 2027-03-13 스카이라이너 요금, 2027-04-01 도쿄·나가사키 숙박세 변경

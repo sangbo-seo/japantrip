@@ -16,7 +16,7 @@ time_needed: 해당없음
 rain_ok: 해당없음
 themes: [쇼핑]
 season: [연중]
-last_checked: 2026-10-22
+last_checked: 2026-12-23
 published: 2026-10-22
 status: 검수
 thumbnail: /img/tax-free-2026-11.jpg
@@ -42,18 +42,17 @@ sources:
   - https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html
 update_note: 2026-10-22 최초 작성. 일본 관광청, 관세청, 국세청 공식 자료 기준
 author: 해당없음
+lead: 11월 1일 구매분부터 세금 포함 결제 후 출국 때 환급받는 방식으로 바뀌었습니다(시행 중)
 ---
 
-# 2026년 11월 일본 면세 환급 절차
+<blockquote>이 글은 2026년 10월 22일에 작성하고 12월 23일에 시행 여부와 핵심 절차를 다시 확인해 일본 관광청, 관세청, 국세청 등 공식 자료를 확인해 정리했습니다. 공식 자료로 확인된 내용만 적었고, 확인하지 못한 항목은 "공식 확인 필요"로 표시했습니다. 개인 블로그 같은 비공식 출처는 근거로 쓰지 않았습니다.</blockquote>
 
-> 이 글은 2026년 10월 22일 기준으로 일본 관광청, 관세청, 국세청 등 공식 자료를 확인해 정리했습니다. 공식 자료로 확인된 내용만 적었고, 확인하지 못한 항목은 "공식 확인 필요"로 표시했습니다. 개인 블로그 같은 비공식 출처는 근거로 쓰지 않았습니다.
+## 변경 사항 {#변경-사항}
 
-## 변경 사항
-
-핵심은 한 줄입니다. 2026년 11월 1일 구매분부터 일본 면세가 "먼저 세금 포함 가격으로 결제하고, 출국할 때 세관 확인을 받은 뒤 소비세 상당액을 돌려받는" 환급(리펀드) 방식으로 바뀝니다(일본 관광청, 일본 관세청). 10월 31일까지는 기존처럼 매장에서 세금을 뺀 가격으로 결제하는 제도가 유지됩니다(일본 관세청).
+핵심은 한 줄입니다. 2026년 11월 1일 구매분부터 일본 면세가 "먼저 세금 포함 가격으로 결제하고, 출국할 때 세관 확인을 받은 뒤 소비세 상당액을 돌려받는" 환급(리펀드) 방식으로 바뀌어 지금 시행 중입니다(일본 관광청, 일본 관세청). 10월 31일까지는 매장에서 세금을 뺀 가격으로 결제하는 이전 제도가 적용됐습니다(일본 관세청).
 
 | 항목 | 10월 31일까지 구매분 | 11월 1일 구매분부터 |
-|---|---|---|
+| --- | --- | --- |
 | 결제 가격 | 세금을 뺀 가격 | 세금 포함 가격, 나중에 환급 |
 | 최소 금액 | 같은 매장 하루 세전 5,000엔 이상 | 변경 없음 (같은 기준) |
 | 일반물품과 소모품 구분 | 구분함 | 구분 폐지 |
@@ -63,7 +62,7 @@ author: 해당없음
 
 (일본 관광청 절차 변경점 비교표, 일본 관광청 여행자용 리플릿)
 
-## 적용 대상과 조건
+## 적용 대상과 조건 {#적용-대상과-조건}
 
 - 대상자: 외국 국적이고 일본에 거주하지 않는 사람입니다. 일본 입국 후 6개월 미만이어야 하고, 단기체류 자격이면 여권으로 확인합니다. 한국 여행자는 여권만 있으면 됩니다(일본 관광청 대상자 일람).
 - 금액 기준: 같은 매장에서 같은 날 산 금액의 세전 합계가 5,000엔 이상이어야 합니다(일본 관세청, 일본 관광청).
@@ -77,7 +76,7 @@ author: 해당없음
 - 수수료: 일본 정부가 환급 수수료를 받지는 않습니다. 다만 환급을 대행하는 업체의 수수료를 여행자가 낼지 매장이 낼지는 법령에 정해진 바가 없고 매장과 업체가 정합니다. 관광청 면세점용 안내는 외국에서는 여행자 부담이 일반적이라고 적고 있습니다(일본 관광청 면세점용 질의응답). 실제 수수료 유무와 금액은 매장마다 달라 공식 확인 필요입니다.
 - 우편으로 부치는 별송: 구매 물품을 우체국 등에서 따로 해외로 보내는 별송은 2025년 3월 31일에 폐지됐습니다. 매장이 해외 배송을 해 주는지는 매장마다 다릅니다(일본 관광청).
 
-## 절차 (순서대로)
+## 절차 (순서대로) {#절차-순서대로}
 
 1. 구매할 때 여권을 제시합니다. 일본에서는 여권으로 대상자 여부를 확인합니다(일본 관광청).
 2. 세금 포함 가격으로 결제합니다. 같은 매장에서 하루 세전 합계가 5,000엔 이상이면 대상입니다.
@@ -89,7 +88,7 @@ author: 해당없음
 
 대안: 나리타, 하네다, 간사이, 주부, 후쿠오카, 신치토세, 나하 공항에서는 Visit Japan Web으로 단말기 대신 온라인으로 처리할 수 있습니다. 보안검색 앞 출발 로비의 전용 와이파이에 연결된 구역 안에서만 가능하고, 미리 Visit Japan Web을 설정해 두어야 합니다. 온라인으로 안 되면 단말기를 쓰면 됩니다(일본 관세청).
 
-## 자주 틀리는 점
+## 자주 틀리는 점 {#자주-틀리는-점}
 
 - 짐부터 맡기는 경우: 위탁 수하물에 넣어 보낸 뒤에는 세관 확인을 받을 수 없고, 맡긴 짐을 다시 꺼내 줄 수도 없습니다. 환급이 안 됩니다(일본 관광청).
 - 도착이 늦는 경우: 탑승 수속 시간에 쫓겨 검사를 중간에 그만두면 확인을 받은 것이 아니고, 이때 항공사와 세관은 보상하지 않습니다(일본 관광청).
@@ -101,27 +100,10 @@ author: 해당없음
 - Visit Japan Web이 필수라고 생각하는 경우: 단말기로 처리할 수 있으므로 필수가 아닙니다. 다만 등록해 두면 입국 심사와 면세점 절차가 수월해진다고 안내합니다(일본 관광청 리플릿).
 - 10월 구매와 11월 구매가 섞인 경우: 제도는 구매일 기준으로 나뉩니다. 관광청 리플릿은 현행 제도와 리펀드 방식을 함께 쓰는 이행 기간은 없다고 안내합니다. 한 여행에서 두 시기에 산 물건이 섞일 때의 출국 처리 세부는 공식 확인 필요입니다.
 - 술: 주류 면세 제도도 같은 날부터 환급 방식으로 옮겨 갑니다(일본 관광청 면세점용 질의응답).
+- 2027년 이후 식품을 살 때: 2027년 4월 1일부터 2029년 3월 31일까지 음식료품(주류·외식 제외) 소비세율이 8%에서 1%로 내려갑니다. 2026년 12월 14일 법률이 성립했습니다(일본 국세청). 이 기간에는 식품에서 돌려받는 소비세 상당액도 달라지므로 영수증의 세율 표기를 확인하세요.
 
-## 공식 출처
-
-- 일본 관광청 여행자용 안내 (새 면세 제도): https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html
-- 일본 관광청 여행자용 질의응답: https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00023.html
-- 일본 관광청 면세점용 질의응답 (수수료, 영수증): https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00024.html
-- 일본 관광청 절차 변경점 비교표: https://www.mlit.go.jp/kankocho/tax-free/content/001977883.pdf
-- 일본 관광청 면세 대상자 일람: https://www.mlit.go.jp/kankocho/tax-free/content/001981481.pdf
-- 일본 관광청 여행자용 영문 리플릿: https://www.mlit.go.jp/kankocho/tax-free/content/001990233.pdf
-- 일본 관세청 면세 제도 안내: https://www.customs.go.jp/kaigairyoko/taxrefund_e.html
-- 일본 관세청 출국 때 세관 확인 절차: https://www.customs.go.jp/kaigairyoko/tetsuzukishousai_e.html
-- 일본 관세청 여행자 통관 안내: https://www.customs.go.jp/english/summary/passenger.htm
-- 일본 국세청 환급 방식 안내: https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/format/002.htm
-- 경제산업성 면세점용 준비 가이드 (매장 쪽 절차): https://www.meti.go.jp/files/000004744.pdf
-- 디지털청 Visit Japan Web 이용 안내: https://services.digital.go.jp/en/visit-japan-web/guide/
-
-### 공식 확인 필요 항목
-
-- 환급 수수료의 유무와 금액, 부담 주체 (매장과 환급업체마다 다름)
-- 환급이 들어오는 시점과 매장이 정한 환급 신청 기한
-- 매장별로 쓸 수 있는 환급 수단 (현금 환급이 되는 공항과 매장)
-- 구마모토, 마쓰야마 등 위 7개 공항 밖 공항의 단말기 위치와 운영 시간
-- 10월 31일 이전 구매분과 11월 1일 이후 구매분을 함께 들고 출국할 때의 세부 처리
-- 한국어 안내 자료의 최신 개정 여부 (관세청과 관광청 한국어 리플릿은 이 글에서 열어 보지 못함)
+<section class="fineprint"><h2 id="공식-출처">공식 출처</h2>
+<ul><li>일본 관광청 여행자용 안내 (새 면세 제도): https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html</li><li>일본 관광청 여행자용 질의응답: https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00023.html</li><li>일본 관광청 면세점용 질의응답 (수수료, 영수증): https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00024.html</li><li>일본 관광청 절차 변경점 비교표: https://www.mlit.go.jp/kankocho/tax-free/content/001977883.pdf</li><li>일본 관광청 면세 대상자 일람: https://www.mlit.go.jp/kankocho/tax-free/content/001981481.pdf</li><li>일본 관광청 여행자용 영문 리플릿: https://www.mlit.go.jp/kankocho/tax-free/content/002028626.pdf</li><li>일본 관광청 여행자용 한국어 리플릿: https://www.mlit.go.jp/kankocho/tax-free/content/002028629.pdf</li><li>일본 관세청 환급 절차 한국어 안내: https://www.customs.go.jp/kaigairyoko/taxrefund/refund_korea.pdf</li><li>일본 관세청 공항별 환급 단말기·세관 검사장 위치: https://www.customs.go.jp/kaigairyoko/taxrefund/map.htm</li><li>일본 관세청 출국 때 세관 확인 절차: https://www.customs.go.jp/kaigairyoko/taxrefund/C-details.html</li><li>일본 관세청 여행자 통관 안내: https://www.customs.go.jp/english/summary/passenger.htm</li><li>일본 국세청 환급 방식 안내: https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/format/002.htm</li><li>경제산업성 면세점용 준비 가이드 (매장 쪽 절차): https://www.meti.go.jp/files/000004744.pdf</li><li>디지털청 Visit Japan Web 이용 안내: https://services.digital.go.jp/en/visit-japan-web/guide/</li><li>일본 세관, 리펀드 방식 면세 제도 (2026-12-23 확인): https://www.customs.go.jp/kaigairyoko/taxrefund.htm</li><li>일본 국세청, 음식료품 소비세율 인하 안내: https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/zeiritsuhikisage.htm</li></ul>
+<h3 id="공식-확인-필요-항목">공식 확인 필요 항목</h3>
+<ul><li>환급 수수료의 유무와 금액, 부담 주체 (매장과 환급업체마다 다름)</li><li>환급이 들어오는 시점과 매장이 정한 환급 신청 기한</li><li>매장별로 쓸 수 있는 환급 수단 (현금 환급이 되는 공항과 매장)</li><li>구마모토, 마쓰야마 등 위 7개 공항 밖 공항의 단말기 운영 시간 (위치는 세관의 공항별 위치 안내에서 확인)</li><li>10월 31일 이전 구매분과 11월 1일 이후 구매분을 함께 들고 출국할 때의 세부 처리</li></ul>
+</section>
